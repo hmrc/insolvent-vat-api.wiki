@@ -1,3 +1,3 @@
 Welcome to the Insolvent VAT API!
 
-[Changelog](https://github.com/hmrc/property-business-api/wiki/Changelog)
+[Changelog](https://github.com/hmrc/insolvent-vat-api/wiki/Change-Log)
